@@ -1,0 +1,23 @@
+event,subevent,event_label,subevent_label, category
+1,10,Duel,Air duel,Defensive
+1,11,Duel,Ground attacking duel,Progression & Dribbling
+1,12,Duel,Ground defending duel,Defensive
+1,13,Duel,Ground loose ball duel,Defensive
+2,20,Foul,Foul,Defensive
+2,27,Foul,Violent Foul,Defensive
+3,30,Free Kick,Corner,Long & Crosses/Link-up Passing
+3,31,Free Kick,Free Kick,Link-up Passing
+3,32,Free Kick,Free kick cross,Long & Crosses
+3,33,Free Kick,Free kick shot,Shooting
+3,35,Free Kick,Penalty,Shooting
+3,36,Free Kick,Throw in,Link-up Passing
+7,70,Others on the ball,Acceleration,Progression & Dribbling
+7,71,Others on the ball,Clearance,Defensive
+7,72,Others on the ball,Touch,Progression & Dribbling
+8,80,Pass,Cross,Long & Crosses
+8,81,Pass,Hand pass,Link-up Passing
+8,82,Pass,Head pass,Link-up Passing
+8,83,Pass,High pass,Long & Crosses
+8,84,Pass,Launch,Long & Crosses
+8,85,Pass,Simple pass,Link-up Passing
+8,86,Pass,Smart pass,Link-up Passing
