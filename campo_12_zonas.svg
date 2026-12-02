@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#14251e"/>
+  <rect x="90" y="60" width="1000" height="600" fill="#277d50"/>
+  <path d="M340 60h250v600H340zm500 0h250v600H840z" fill="#2c8858"/>
+  <g fill="none" stroke="#e9f4e8" stroke-width="4">
+    <rect x="90" y="60" width="1000" height="600"/>
+    <path d="M590 60v600 M90 220h160v280H90 M1090 220H930v280h160 M90 290h60v140H90 M1090 290h-60v140h60"/>
+    <circle cx="590" cy="360" r="85"/>
+    <circle cx="590" cy="360" r="4" fill="#e9f4e8"/>
+    <circle cx="195" cy="360" r="4" fill="#e9f4e8"/>
+    <circle cx="985" cy="360" r="4" fill="#e9f4e8"/>
+  </g>
+  <g stroke="#fff" stroke-width="4" stroke-dasharray="12 9" opacity="0.85">
+    <path d="M340 60v600 M840 60v600 M90 260h1000 M90 460h1000"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#fff" stroke="#17472f" stroke-width="5" paint-order="stroke">
+    <text x="215" y="166">Zona 1</text>
+    <text x="465" y="166">Zona 4</text>
+    <text x="715" y="166">Zona 7</text>
+    <text x="965" y="166">Zona 10</text>
+    <text x="215" y="369">Zona 2</text>
+    <text x="465" y="369">Zona 5</text>
+    <text x="715" y="369">Zona 8</text>
+    <text x="965" y="369">Zona 11</text>
+    <text x="215" y="566">Zona 3</text>
+    <text x="465" y="566">Zona 6</text>
+    <text x="715" y="566">Zona 9</text>
+    <text x="965" y="566">Zona 12</text>
+  </g>
+</svg>
