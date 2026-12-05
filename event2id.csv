@@ -11,6 +11,7 @@ event,subevent,event_label,subevent_label, category
 3,33,Free Kick,Free kick shot,Shooting
 3,35,Free Kick,Penalty,Shooting
 3,36,Free Kick,Throw in,Link-up Passing
+4, 40, Goalkeeper leaving line, Goalkeeper leaving line, Goalkeeper Leaving Line
 7,70,Others on the ball,Acceleration,Progression & Dribbling
 7,71,Others on the ball,Clearance,Defensive
 7,72,Others on the ball,Touch,Progression & Dribbling
@@ -21,4 +22,6 @@ event,subevent,event_label,subevent_label, category
 8,84,Pass,Launch,Long & Crosses
 8,85,Pass,Simple pass,Link-up Passing
 8,86,Pass,Smart pass,Link-up Passing
-10,100,Shot,Shot, Shooting
+9, 90, Save attempt, Reflexes, Goalkeeper Reflexes
+9, 91, Save attempt, Save attempt, Goalkeeper Save Attempt
+10,100,Shot,Shot, Shooting/Header
